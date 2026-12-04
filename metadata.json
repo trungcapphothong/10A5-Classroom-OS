@@ -1,0 +1,10 @@
+{
+  "name": "Remix 10A5 Classroom OS",
+  "description": "Hệ điều hành quản lý lớp học đa nền tảng PWA siêu nhẹ, tối ưu cho thiết bị cấu hình thấp và chế độ offline.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
